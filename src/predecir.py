@@ -8,7 +8,7 @@ import pandas as pd
 # ======================================================================
 MODELO_ACTIVO = 'KNN'           # Opciones: 'LINEAL', 'LOGISTICA', 'ARBOL', 'RF', 'KNN'
  
-LAT, LON = -0.255201, -78.533119   # Coordenadas de TU casa
+LAT, LON = -0.2552, -78.5331   # Coordenadas de TU casa
 SECTOR   = 'Cardenal de la Torre'       # Sector general (SIN dirección exacta)
  
 # --- 1. Regresión Lineal (pega tus 4 coeficientes de Orange) ---
