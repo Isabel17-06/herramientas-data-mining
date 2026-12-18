@@ -6,7 +6,7 @@ import pandas as pd
 # ======================================================================
 # BLOQUE DE CONFIGURACIÓN (SOLO EDITA ESTA SECCIÓN — IGUAL QUE SESIÓN 4)
 # ======================================================================
-MODELO_ACTIVO = 'RF'           # Opciones: 'LINEAL', 'LOGISTICA', 'ARBOL', 'RF', 'KNN'
+MODELO_ACTIVO = 'KNN'           # Opciones: 'LINEAL', 'LOGISTICA', 'ARBOL', 'RF', 'KNN'
  
 LAT, LON = -0.255201, -78.533119   # Coordenadas de TU casa
 SECTOR   = 'Cardenal de la Torre'       # Sector general (SIN dirección exacta)
