@@ -1,31 +1,23 @@
 {
-  "actualizado_ecuador": "2026-12-19 01:05",
+  "actualizado_ecuador": "2026-12-19 02:05",
   "sector": "Cardenal de la Torre",
   "modelo_codigo": "KNN",
   "modelo_nombre": "k-NN (Orange .pkl)",
   "tipo_valor_extra": "prob_pct",
   "auditoria_24h": {
     "efectividad_pct": 58.3,
-    "vn": 9,
+    "vn": 10,
     "fp": 10,
     "fn": 0,
-    "vp": 5
+    "vp": 4
   },
   "resumen_vivo": {
-    "horas_verificadas": 22,
-    "aciertos": 14,
+    "horas_verificadas": 23,
+    "aciertos": 15,
     "fallos": 8,
-    "efectividad_viva_pct": 63.6
+    "efectividad_viva_pct": 65.2
   },
   "pronostico_6h": [
-    {
-      "time": "2026-12-19T02:00",
-      "temperature_2m": 10.3,
-      "relative_humidity_2m": 98,
-      "wind_speed_10m": 2.2,
-      "pred_llueve": "No",
-      "valor_extra": 42.9
-    },
     {
       "time": "2026-12-19T03:00",
       "temperature_2m": 10.7,
@@ -65,6 +57,14 @@
       "wind_speed_10m": 5.2,
       "pred_llueve": "No",
       "valor_extra": 42.9
+    },
+    {
+      "time": "2026-12-19T08:00",
+      "temperature_2m": 13.8,
+      "relative_humidity_2m": 72,
+      "wind_speed_10m": 1.7,
+      "pred_llueve": "No",
+      "valor_extra": 14.3
     }
   ]
 }
