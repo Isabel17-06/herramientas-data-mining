@@ -1,5 +1,5 @@
 {
-  "actualizado_ecuador": "2026-12-22 03:05",
+  "actualizado_ecuador": "2026-12-22 04:05",
   "sector": "Cardenal de la Torre",
   "modelo_codigo": "KNN",
   "modelo_nombre": "k-NN (Orange .pkl)",
@@ -12,57 +12,57 @@
     "vp": 3
   },
   "resumen_vivo": {
-    "horas_verificadas": 95,
-    "aciertos": 71,
+    "horas_verificadas": 96,
+    "aciertos": 72,
     "fallos": 24,
-    "efectividad_viva_pct": 74.7
+    "efectividad_viva_pct": 75.0
   },
   "pronostico_6h": [
     {
-      "time": "2026-12-22T04:00",
-      "temperature_2m": 10.6,
-      "relative_humidity_2m": 83,
-      "wind_speed_10m": 3.9,
-      "pred_llueve": "No",
-      "valor_extra": 14.3
-    },
-    {
       "time": "2026-12-22T05:00",
-      "temperature_2m": 10.4,
-      "relative_humidity_2m": 84,
-      "wind_speed_10m": 1.7,
-      "pred_llueve": "No",
-      "valor_extra": 28.6
-    },
-    {
-      "time": "2026-12-22T06:00",
-      "temperature_2m": 10.3,
-      "relative_humidity_2m": 83,
-      "wind_speed_10m": 4.9,
-      "pred_llueve": "No",
-      "valor_extra": 42.9
-    },
-    {
-      "time": "2026-12-22T07:00",
-      "temperature_2m": 11.4,
-      "relative_humidity_2m": 82,
+      "temperature_2m": 11.2,
+      "relative_humidity_2m": 79,
       "wind_speed_10m": 3.4,
       "pred_llueve": "No",
       "valor_extra": 14.3
     },
     {
+      "time": "2026-12-22T06:00",
+      "temperature_2m": 11.1,
+      "relative_humidity_2m": 78,
+      "wind_speed_10m": 4.6,
+      "pred_llueve": "No",
+      "valor_extra": 28.6
+    },
+    {
+      "time": "2026-12-22T07:00",
+      "temperature_2m": 12.1,
+      "relative_humidity_2m": 76,
+      "wind_speed_10m": 3.2,
+      "pred_llueve": "No",
+      "valor_extra": 28.6
+    },
+    {
       "time": "2026-12-22T08:00",
-      "temperature_2m": 13.6,
-      "relative_humidity_2m": 67,
-      "wind_speed_10m": 1.0,
+      "temperature_2m": 13.3,
+      "relative_humidity_2m": 68,
+      "wind_speed_10m": 2.8,
       "pred_llueve": "No",
       "valor_extra": 14.3
     },
     {
       "time": "2026-12-22T09:00",
-      "temperature_2m": 15.0,
-      "relative_humidity_2m": 63,
-      "wind_speed_10m": 3.6,
+      "temperature_2m": 14.6,
+      "relative_humidity_2m": 65,
+      "wind_speed_10m": 3.0,
+      "pred_llueve": "No",
+      "valor_extra": 14.3
+    },
+    {
+      "time": "2026-12-22T10:00",
+      "temperature_2m": 16.5,
+      "relative_humidity_2m": 60,
+      "wind_speed_10m": 6.5,
       "pred_llueve": "No",
       "valor_extra": 14.3
     }
