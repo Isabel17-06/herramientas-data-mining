@@ -1,70 +1,70 @@
 {
-  "actualizado_ecuador": "2027-01-02 03:05",
+  "actualizado_ecuador": "2027-01-02 04:05",
   "sector": "Cardenal de la Torre",
   "modelo_codigo": "KNN",
   "modelo_nombre": "k-NN (Orange .pkl)",
   "tipo_valor_extra": "prob_pct",
   "auditoria_24h": {
-    "efectividad_pct": 70.8,
-    "vn": 1,
-    "fp": 3,
-    "fn": 4,
-    "vp": 16
+    "efectividad_pct": 62.5,
+    "vn": 4,
+    "fp": 6,
+    "fn": 3,
+    "vp": 11
   },
   "resumen_vivo": {
-    "horas_verificadas": 358,
-    "aciertos": 257,
+    "horas_verificadas": 359,
+    "aciertos": 258,
     "fallos": 101,
-    "efectividad_viva_pct": 71.8
+    "efectividad_viva_pct": 71.9
   },
   "pronostico_6h": [
     {
-      "time": "2027-01-02T04:00",
-      "temperature_2m": 12.2,
-      "relative_humidity_2m": 92,
-      "wind_speed_10m": 0.7,
-      "pred_llueve": "No",
-      "valor_extra": 28.6
-    },
-    {
       "time": "2027-01-02T05:00",
-      "temperature_2m": 12.2,
-      "relative_humidity_2m": 91,
+      "temperature_2m": 10.7,
+      "relative_humidity_2m": 86,
       "wind_speed_10m": 1.7,
       "pred_llueve": "No",
-      "valor_extra": 42.9
+      "valor_extra": 28.6
     },
     {
       "time": "2027-01-02T06:00",
-      "temperature_2m": 12.4,
-      "relative_humidity_2m": 88,
-      "wind_speed_10m": 0.8,
-      "pred_llueve": "No",
-      "valor_extra": 28.6
-    },
-    {
-      "time": "2027-01-02T07:00",
-      "temperature_2m": 12.4,
-      "relative_humidity_2m": 88,
-      "wind_speed_10m": 3.1,
-      "pred_llueve": "No",
-      "valor_extra": 28.6
-    },
-    {
-      "time": "2027-01-02T08:00",
-      "temperature_2m": 13.6,
-      "relative_humidity_2m": 84,
-      "wind_speed_10m": 1.6,
+      "temperature_2m": 11.0,
+      "relative_humidity_2m": 83,
+      "wind_speed_10m": 1.7,
       "pred_llueve": "No",
       "valor_extra": 0.0
     },
     {
-      "time": "2027-01-02T09:00",
-      "temperature_2m": 16.0,
-      "relative_humidity_2m": 70,
-      "wind_speed_10m": 3.0,
+      "time": "2027-01-02T07:00",
+      "temperature_2m": 11.6,
+      "relative_humidity_2m": 88,
+      "wind_speed_10m": 2.3,
       "pred_llueve": "No",
       "valor_extra": 14.3
+    },
+    {
+      "time": "2027-01-02T08:00",
+      "temperature_2m": 12.7,
+      "relative_humidity_2m": 89,
+      "wind_speed_10m": 2.3,
+      "pred_llueve": "No",
+      "valor_extra": 14.3
+    },
+    {
+      "time": "2027-01-02T09:00",
+      "temperature_2m": 14.2,
+      "relative_humidity_2m": 83,
+      "wind_speed_10m": 2.8,
+      "pred_llueve": "No",
+      "valor_extra": 14.3
+    },
+    {
+      "time": "2027-01-02T10:00",
+      "temperature_2m": 15.3,
+      "relative_humidity_2m": 79,
+      "wind_speed_10m": 3.5,
+      "pred_llueve": "No",
+      "valor_extra": 28.6
     }
   ]
 }
